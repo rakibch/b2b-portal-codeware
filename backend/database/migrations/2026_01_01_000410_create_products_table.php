@@ -48,7 +48,7 @@ return new class extends Migration
             $table->index(['is_active', 'category_id']);
             $table->index(['is_active', 'brand_id']);
             $table->index(['is_active', 'is_featured']);
-            $table->index('search_index');
+        
         });
 
         if (in_array(DB::getDriverName(), ['mysql', 'mariadb', 'pgsql'], true)) {
